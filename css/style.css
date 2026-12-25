@@ -155,7 +155,7 @@ input[type=date]{padding:8px 9px;font-size:16px}
 .swatch{display:flex;height:38px;border-radius:10px;overflow:hidden;margin-top:6px}.swatch i{flex:1}
 
 .kids{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:12px}
-.kid{background:var(--color-paper);border:2px solid var(--color-line);border-radius:20px;padding:12px;text-align:center;line-height:1.35}
+.kid{display:flex;flex-direction:column;align-items:center;background:var(--color-paper);border:2px solid var(--color-line);border-radius:20px;padding:12px;text-align:center;line-height:1.35}
 .kid:hover{border-color:var(--color-accent)}
 .kid b{display:block;font:700 18px/1.4 var(--font-title)}
 .code{font:700 38px/1.2 var(--font-title);letter-spacing:.12em;color:var(--color-accent)}
